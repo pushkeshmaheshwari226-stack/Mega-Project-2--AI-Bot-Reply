@@ -1,2 +1,22 @@
-# Mega-Project-2--AI-Bot-Reply
-Mega Project 2 – AI Bot Reply is an intelligent chatbot application built using Python that can understand user queries and generate automated, meaningful responses. The project highlights skills in AI development, NLP fundamentals, and real-world conversational system design.
+# AI Chatbot — Python
+
+Python chatbot application that understands user text queries and generates
+automated, contextual responses using natural language processing.
+
+## Features
+- Processes natural language user input
+- Pattern-matching and intent-based response logic
+- Clean command-line interface with conversation loop
+
+## Tech Stack
+Python 3 · `nltk` (Natural Language Toolkit)
+
+## Setup
+
+```bash
+pip install nltk
+python chatbot.py
+```
+
+## Skills Demonstrated
+NLP basics · Text preprocessing · Python scripting
